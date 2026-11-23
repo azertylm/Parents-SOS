@@ -1,0 +1,6 @@
+{
+  "name": "Papa/Maman SOS — Alphabette",
+  "description": "Boîte à outils de secours bienveillante pour les parents d'enfants de 3 à 12 ans : réponses aux questions impossibles, histoires du soir interactives et défis anti-crises par le jeu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

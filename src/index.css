@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    transition: font-size 0.15s ease;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* 3 niveaux du Mode BIG agissant sur tout le site (rem) sans débordement horizontal sur mobile */
+  html[data-big-level="0"] {
+    font-size: 16px;
+  }
+
+  html[data-big-level="1"] {
+    font-size: 18px;
+  }
+
+  html[data-big-level="2"] {
+    font-size: 20px;
+  }
+
+  @media (min-width: 640px) {
+    html[data-big-level="1"] {
+      font-size: 19px;
+    }
+
+    html[data-big-level="2"] {
+      font-size: 22px;
+    }
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+/* Confort d'interligne accru en niveaux BIG 1 et BIG 2 sur tout le site */
+html[data-big-level="1"] body {
+  line-height: 1.6;
+}
+
+html[data-big-level="2"] body {
+  line-height: 1.65;
+}
+
+/* Print optimization */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
