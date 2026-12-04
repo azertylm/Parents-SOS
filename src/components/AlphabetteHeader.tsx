@@ -745,8 +745,8 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                   }`}
                 >
                   <p className="text-[15px] leading-relaxed font-semibold">
-                    Lancement de l’abonnement payant le{' '}
-                    <span className="underline decoration-amber-500">7 mai</span> au tarif de{' '}
+                    Début de l’abonnement payant le{' '}
+                    <span className="underline decoration-amber-500"> 7 mai 2027</span> au tarif de{' '}
                     <strong>15 € / an par application</strong>, tarif unique.
                   </p>
                 </div>
