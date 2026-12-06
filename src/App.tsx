@@ -19,7 +19,7 @@ import {
   MessageCircle,
   ExternalLink,
 } from 'lucide-react';
-import { AlphabetteHeader, BigLevel } from './components/AlphabetteHeader';
+import type { BigLevel } from './components/AlphabetteHeader';
 import {
   AgeGroup,
   PourquoiAnswer,
@@ -571,26 +571,7 @@ export default function App() {
 
   return (
     <div className={`min-h-screen flex flex-col transition-colors duration-200 ${surfaceBg}`}>
-      {/* MANDATORY ALPHABETTE DOUBLE BAR (Fixed px dimensions, unaffected by Mode BIG) */}
-      <AlphabetteHeader
-        bigLevel={bigLevel}
-        onCycleBigLevel={handleCycleBigLevel}
-        onSetBigLevel={setBigLevel}
-        isDarkMode={isDarkMode}
-        onToggleDarkMode={() => {
-          if (isVeilleuseMode) {
-            setIsVeilleuseMode(false);
-            setIsDarkMode(false);
-          } else {
-            setIsDarkMode((prev) => !prev);
-          }
-        }}
-        isSpeaking={isSpeaking}
-        onToggleSpeakMain={handleToggleSpeakMain}
-        onResetHome={() => setActiveTab('pourquoi')}
-        isVeilleuseMode={isVeilleuseMode}
-        onToggleVeilleuseMode={() => setIsVeilleuseMode((prev) => !prev)}
-      />
+
 
       {/* MAIN CONTENT AREA (Scales across the entire site in 3-level BIG mode or Veilleuse Mode) */}
       <main
